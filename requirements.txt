@@ -1,0 +1,8 @@
+requests
+torch
+transformers
+langchain-core
+accelerate
+gradio
+langchain-huggingface
+
